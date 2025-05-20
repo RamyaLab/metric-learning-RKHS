@@ -1,9 +1,0 @@
-python run_tatli_new.py -m r=2 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=23
-python run_tatli_new.py -m r=3 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=18
-python run_tatli_new.py -m r=4 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=16
-python run_tatli_new.py -m r=5 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=16
-python run_tatli_new.py -m r=6 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=16
-python run_tatli_new.py -m r=7 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=16
-python run_tatli_new.py -m r=8 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=16
-python run_tatli_new.py -m r=9 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=16
-python run_tatli_new.py -m r=10 T=5000 seed=0,1,2,3,4 solver=MOSEK project_name=r-2-10-T-5000-unfix-u-highnoise-50 d=10 kernel_1=gaussian kernel_2=gaussian noise=True noise_param=16
