@@ -1,0 +1,21 @@
+seed: 0
+T: 100
+n_folds: 10
+T_val: 10000
+eigen_cutoff: 10
+kernel_type: "linear"
+kernel_params:
+  sigma: 1
+  coef: 1
+  degree: 2
+  alpha: 1
+theta_max_multiplier: 4
+a: 0
+b: 0.1
+gamma: 100000
+lambda_: 1
+loss_type: "logistic"
+constraint_type: "nuc"
+solver: "MOSEK"
+verbose: false
+project_name: "spiral_test"

@@ -1,0 +1,21 @@
+seed: 42
+p: 300
+d: 10
+n: 300
+n_test: 100
+mode: "tatli"
+y_deterministic: true
+n_triplets: 100
+n_triplets_test: 20
+K_type: "dense"
+loss_type: "logistic"
+constraint_type: "nuc"
+kernel_type: "gaussian"
+kernel_params:
+  sigma: 1
+solver: "SCS"
+project_name: "test"
+experiment_name: ${project_name}_${seed}_${p}_${d}_${n}_${n_triplets}_${K_type}_${loss_type}_${constraint_type}_${solver}
+
+# defaults:
+#  - override hydra/launcher: joblib

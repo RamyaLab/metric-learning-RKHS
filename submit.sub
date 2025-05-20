@@ -1,0 +1,19 @@
+executable = run.sh
+arguments = $(line) 
+   		
+# Specify the name of the log, standard error, and standard output (or "screen output") files. Wherever you see $(Cluster), HTCondor will insert the 
+#  queue number assigned to this set of jobs at the time of submission.
+log = $(Cluster)_$(Process).log
+error = $(Cluster)_$(Process).err
+output = $(Cluster)_$(Process).out
+   
+transfer_input_files = run_tatli_new.py, utils.py, kernel.py, distributions.py, config_tatli_new.yaml, mosek.lic
+   
+# Tell HTCondor requirements (e.g., operating system) your job needs, 
+# what amount of compute resources each job will need on the computer where it runs.
+request_cpus = 8
+request_memory = 128GB
+request_disk = 2GB
+   
+# Tell HTCondor to run 3 instances of our job:
+queue line from inputs.inp

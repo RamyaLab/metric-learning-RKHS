@@ -1,0 +1,1 @@
+python inputs.py --seed 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 --p 50 --d 10 --n 200 --n_triplets 10000 20000 30000 40000 50000 60000 70000 80000 --loss_type logistic --constraint_type nuc l_12 --project_name jain-et-al-p50-d8 --K_type dense sparse

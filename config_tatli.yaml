@@ -1,0 +1,24 @@
+d_low_rank: 7
+d_euclidean: 7
+seed: 0
+num_tests: 100
+m_train: 100
+m_test: 100
+K_type: "dense"
+kernel_type_y_true: "gaussian"
+kernel_type_solve: "linear"
+deterministic: false 
+kernel_params:
+  sigma: 1
+  coef: 1
+  degree: 2
+  alpha: 1
+eigen_cutoff: 7
+loss_type: "logistic"
+constraint_type: "nuc"
+verbose: false
+solver: "SCS"
+project_name: "test_tatli"
+
+defaults:
+ - override hydra/launcher: joblib

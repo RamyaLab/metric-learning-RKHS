@@ -1,0 +1,4 @@
+python run_tatli_experiment_v1.py -m project_name=food100_img2vec_v1_sigmoid_hypsearch kernel_params.alpha=0.1,0.2,0.5,1,2,5 kernel_type=sigmoid loss_type=logistic,hinge
+python run_tatli_experiment_v1.py -m project_name=food100_img2vec_v1_laplacian_hypsearch kernel_params.alpha=0.1,0.2,0.5,1,2,5 kernel_type=laplacian loss_type=logistic,hinge
+python run_tatli_experiment_v1.py -m project_name=food100_img2vec_v1_poly_hypsearch kernel_params.degree=2,3,4,5 kernel_type=poly loss_type=hinge,logistic
+python run_tatli_experiment_v1.py -m project_name=food100_img2vec_v1_gaussian_hypsearch kernel_params.sigma=0.1,0.2,0.5,1,2,5 loss_type=hinge,logistic

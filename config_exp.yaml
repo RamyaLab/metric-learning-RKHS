@@ -1,0 +1,23 @@
+kernel_type: "gaussian"
+eigen_cutoff: 10
+kernel_params:
+  sigma: 1
+  coef: 1
+  degree: 2
+  alpha: 1
+loss_type: "hinge"
+constraint_type: "nuc"
+verbose: false 
+solver: "MOSEK"
+dataset: "food100_img2vec"
+gamma: 1
+lambda_: 1
+project_name: "testtest"
+
+
+# hydra:
+#   launcher:
+#     n_jobs: 5
+# 
+# defaults:
+#  - override hydra/launcher: joblib

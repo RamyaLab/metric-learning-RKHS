@@ -1,0 +1,28 @@
+d: 7
+r: 1
+seed: 0
+T: 10
+T_val: 1000
+kernel_1: "gaussian"
+kernel_2: "gaussian"
+kernel_params:
+  sigma: 1
+  coef: 1
+  degree: 2
+  alpha: 1
+eigen_cutoff: 10
+eigen_threshold: 
+loss_type: "logistic"
+constraint_type: "nuc"
+verbose: false
+solver: "MOSEK"
+project_name: "tatli_new_noise_4percent"
+noise: False
+noise_param: 2000
+
+# hydra:
+#   launcher:
+#     n_jobs: 2
+# 
+# defaults:
+#  - override hydra/launcher: joblib
